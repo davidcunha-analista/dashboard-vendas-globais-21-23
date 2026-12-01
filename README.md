@@ -38,5 +38,5 @@ O resultado é um dashboard interativo com indicadores comerciais, evolução me
 
 ## Dashboard Completa
 
-[**Visualizar Dashboard de Vendas Globais (2021–2023)**](Dashboard_vendas.html)
+[👉 Clique aqui para acessar a dashboard](Dashboard_vendas.html)
 
