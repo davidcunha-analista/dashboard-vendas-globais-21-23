@@ -36,7 +36,7 @@ O resultado é um dashboard interativo com indicadores comerciais, evolução me
 ## Ferramentas
 (EDA, Analise Descritiva) (OBS: Uso De IA) 
 
-## Dashboard Completa
+## 📊 Dashboard Interativa
 
-[👉 Clique aqui para acessar a dashboard](Dashboard_vendas.html)
+[➡︎ Clique aqui para acessar a Dashboard](https://davidcunha-analista.github.io/dashboard-vendas-globais-21-23/)
 
